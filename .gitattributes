@@ -1,0 +1,33 @@
+# Git 属性配置
+# 确保文件在不同系统上正确处理
+
+# 自动检测文本文件并规范化行尾
+* text=auto
+
+# 明确声明你希望始终规范化并转换为本机行尾的文件
+*.js text eol=lf
+*.jsx text eol=lf
+*.json text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# 明确声明二进制文件（所有其他文件）
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.tar.gz binary
+*.docx binary
+
+# 防止意外合并
+package-lock.json merge=union
+yarn.lock merge=union
+

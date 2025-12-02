@@ -1,0 +1,19 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+httpx==0.25.2
+python-dotenv==1.0.0
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# 文件读取依赖
+python-docx==1.1.0
+PyPDF2==3.0.1
+Pillow==10.1.0
+
+# OCR 依赖（至少安装一个，推荐 cnocr）
+# 选项1: cnocr（推荐，中文 OCR，无需额外系统依赖）
+cnocr>=2.3.0
+
+# 选项2: pytesseract（需要系统安装 Tesseract OCR）
+# pytesseract==0.3.10
+
